@@ -1,0 +1,7 @@
+pyTelegramBotAPI
+pyotp
+requests
+flask
+gspread
+oauth2client
+
